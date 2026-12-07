@@ -1,0 +1,169 @@
+<html>
+  <head>
+    <title>ABHILASH PORTFOLIO</title>
+
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body id="top">
+    <header>
+      <h1>ABHILASH</h1>
+      <nav>
+        <a href="#home">HOME</a>
+        <a href="#about">ABOUT</a>
+        <a href="#education">EDUCATION</a>
+        <a href="#skills">SKILLS</a>
+        <a href="#projecs">PROJECT</a>
+        <a href="#contacts">CONTACTS</a>
+      </nav>
+      <button id="themebtn">DARK</button>
+    </header>
+
+    <!-- //HOME SECTION -->
+    <section id="home" class="hero">
+      <div class="hero-content">
+        <h3>WELCOME TO MY PORTFOLIO</h3>
+        <h1 id="greeting">Hello,I'm Abhilash</h1>
+        <h2>COMPUTER SCIENCE ENGINEERIN STUDENT</h2>
+        <p>
+          I am passionate about programming,webdevelopment and learning new
+          technologies. I enjoy creating websites and solving problems.
+        </p>
+        <a href="#projects" class="btn">View projects</a>
+        <a href="#contacts" class="btn online">Contact Me</a>
+      </div>
+      <div class="profile">
+        <img src=" " alt="My profile" />
+      </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="section">
+      <h1>About me</h1>
+      <p>
+        I am a B.tech Computer Science Engineering student. I am interested in
+        web development,programming and technology. my goal is to become a
+        skilled software developer
+      </p>
+
+      <h3>My interests</h3>
+
+      <ul>
+        <li>Web Development</li>
+        <li>Programming</li>
+        <li>Learning new technologies</li>
+        <li>problem solving</li>
+      </ul>
+
+      <h3>My learning process</h3>
+      <ol>
+        <li>learning programming fundamentals</li>
+        <li>practicing coding</li>
+        <li>build projects</li>
+      </ol>
+    </section>
+
+    <!-- EDUCATION SECTION -->
+    <section id="education" class="section">
+      <h1>MY EDUCATION</h1>
+      <table>
+        <caption>
+          Educational details
+        </caption>
+        <thead>
+          <tr>
+            <th>course</th>
+            <th>institution</th>
+            <th>year</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>BTECH CSE</td>
+            <td>RGUKT NUZVID</td>
+            <td>2025-2029</td>
+          </tr>
+          <tr>
+            <td>PUC</td>
+            <td>RGUKT NUZVID</td>
+            <td>2023-2025</td>
+          </tr>
+          <tr>
+            <td>SSC</td>
+            <td>ZPHS</td>
+            <td>2022-2023</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- SKILLS SECTION -->
+    <section id="skills" class="section">
+      <h1>MY skills</h1>
+      <div id="skillsGrid" class="skills-grid"></div>
+    </section>
+
+    <!-- PROJECTS SECTION -->
+    <section id="projects" class="section">
+      <h1>MY PROJECTS</h1>
+      <div id="projectssGrid" class="projects-grid"></div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contacts" class="section">
+      <h1>CONTACT ME</h1>
+      <div class="contact-container">
+        <form id="contactForm">
+          <label for="email">EMAIL</label>
+          <input
+            type="email"
+            id="email"
+            placeholder="Enter your email"
+            required
+          />
+          <label for="message">MESSAGES</label>
+          <textarea
+            id="message"
+            placeholder="enter your message"
+            rows="5"
+            required
+          >
+          </textarea>
+          <button type="submit" class="btn">SEND message</button>
+          <p id="formMsg"></p>
+        </form>
+
+        <div class="contact-info">
+          <h2>Get in Touch</h2>
+          <p>Email:abhilash@example.com</p>
+          <a href="mailto:abhilash@example.com">SEND EMAIL</a><br /><br />
+          <a
+            href="https://github.com/"
+            target="_blank"
+            rel="noopener noreferrer"
+            >GITHUB</a
+          ><br /><br />
+          <a
+            href="https://linkedin.com/"
+            target="_blank"
+            rel="noopener noreferrer"
+            >GITHUB</a
+          ><br /><br />
+          <iframe
+            title="OpenStreetMap"
+            src="https://www.openstreetmap.org/export/embed.html"
+            width="100%"
+            height="200"
+          >
+          </iframe>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <p>Copyright <span id="year"></span> Abhilash.All Rights Reserved</p>
+      <a href="#top">Back to top</a>
+    </footer>
+    <button id="backToTop"></button>
+  </body>
+</html>
